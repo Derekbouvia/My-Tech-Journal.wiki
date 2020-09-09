@@ -1,5 +1,5 @@
 # Dereks Tech Journal
-##Course Journals
+## Course Journals
 * [[SYS-140-04]]
 
 ***
