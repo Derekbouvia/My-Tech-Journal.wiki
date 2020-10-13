@@ -5,4 +5,4 @@
 ***
 
 Topics
-Because i was logged in from home and off campus i used 
+
