@@ -1,0 +1,1 @@
+In this lab i obtained additional knowledge on storage technology. It was useful to breakdown the details of my disk drive in my computer to better understand the specific components and furthermore the specific parts of the hard drive. By comparing different models and price points it allowed me to see what equates to a more expensive setup.
