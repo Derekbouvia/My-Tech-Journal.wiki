@@ -3,3 +3,4 @@
 * [[09/13/20 Lab 2 Processors]]
 * [[09/29/29 Process Lab Accessing Data In Memory]]
 * [[10/06/20 Lab 4 Hard Drives]]
+* [[10/13/20 Lab 5 PC Purchase]]
