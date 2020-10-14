@@ -1,1 +1,1 @@
-In this lab i obtained some basic knowledge of various types of processors used in computers, mobile devices, and laptops. I researched my personal mobile device to learn more about its specific processor and other features.
+In this lab i obtained some basic knowledge of various types of processors used in computers, mobile devices, and laptops. I researched my personal mobile device to learn more about its specific processor and other features. I found it very useful learning about different processors and the differences between them.
