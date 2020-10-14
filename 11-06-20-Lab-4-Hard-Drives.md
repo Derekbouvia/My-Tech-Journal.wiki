@@ -1,0 +1,1 @@
+In this lab i obtained additional knowledge on storage technology as well as differences between them. I also did some investigating with the disc drive with my computer and information pertaining to it.
