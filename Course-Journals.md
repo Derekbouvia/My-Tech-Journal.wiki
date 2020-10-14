@@ -1,0 +1,5 @@
+*[[Week 1 Journal]]
+*[[Week 2 Journal]]
+*[[Weel 3 Journal]]
+*[[Week 4 Journal]]
+*[[Week 5 Journal]]
