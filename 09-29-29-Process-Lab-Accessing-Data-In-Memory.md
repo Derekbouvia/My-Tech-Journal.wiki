@@ -1,0 +1,1 @@
+In this lab I logged into the virtual windows computer I also learned to use command prompt to look up files in the directory as well as using a tool called Volatility to extract data from the disc image. 
