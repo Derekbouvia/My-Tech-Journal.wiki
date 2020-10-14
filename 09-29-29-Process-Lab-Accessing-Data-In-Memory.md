@@ -1,1 +1,1 @@
-In this lab I logged into the virtual windows computer I also learned to use command prompt to look up files in the directory as well as using a tool called Volatility to extract data from the disc image. 
+In this lab I logged into the virtual windows computer I also learned to use command prompt to look up files in the directory as well as using a tool called Volatility to extract data from the disc image. It was useful to learn about how to use the cmd prompt right from the location text bar as a shortcut and also how to navigate throughout the directory.
