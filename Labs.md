@@ -1,0 +1,5 @@
+* [[09/08/20 Lab 0 Connecting to Cyber.local Remotely]] 
+* [[09/11/20 Lab 1 Data Types]]
+* [[09/13/20 Lab 2 Processors]]
+* [[09/29/29 Process Lab Accessing Data In Memory]]
+* [[10/06/20 Lab 4 Hard Drives]]
