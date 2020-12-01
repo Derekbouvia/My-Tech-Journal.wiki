@@ -3,3 +3,6 @@
 * [[Week 3 Journal]]
 * [[Week 4 Journal]]
 * [[Week 5 Journal]]
+* [[Week 6 Journal]]
+* [[Week 8 Journal]]
+* [[Week 9 Journal]]
