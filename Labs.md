@@ -4,3 +4,8 @@
 * [[09/29/29 Process Lab Accessing Data In Memory]]
 * [[10/06/20 Lab 4 Hard Drives]]
 * [[10/13/20 Lab 5 PC Purchase]]
+* [[10/20/20 Lab 6 Sys Internals Tools]]
+* [[11/03/20 Lab 7 Accessibility Options]]
+* [[11/10/20 Lab 7b Creating Your Own Virtual Machine]]
+* [[11/10/20 Lab 8a Exploring Network Tools]]
+* [[11/10/20 Lab 8b TCPView and Whois]]
