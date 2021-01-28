@@ -1,7 +1,7 @@
 # Dereks Tech Journal
 ## SYS-140-04
-* [[SYS-140-04 Labs]]
-* [[SYS-140-04 Course Journals]]
+* [[Labs]]
+* [[Course Journals]]
 
 ***
 
