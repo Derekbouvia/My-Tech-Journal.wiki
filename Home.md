@@ -6,8 +6,8 @@
 ***
 
 ## NET-150-01
-* [[Labs]]
-* [[Course Journals]]
+* [[NET Labs]]
+* [[NET Course Journals]]
 ***
 
 Topics
