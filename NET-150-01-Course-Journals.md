@@ -1,1 +1,1 @@
-* [[Week 1 Journal]]
+* [[NET150-01 Week 1 Journal]]
