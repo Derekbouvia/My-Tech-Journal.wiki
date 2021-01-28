@@ -3,6 +3,8 @@
 * [[Labs]]
 * [[Course Journals]]
 ## NET-150-01
+* [[Labs]]
+* [[Course Journals]]
 ***
 
 Topics
