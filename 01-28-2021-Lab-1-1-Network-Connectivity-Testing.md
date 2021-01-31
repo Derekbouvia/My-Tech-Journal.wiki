@@ -1,9 +1,9 @@
 # **Commands**
-**IP Config Command**
+## **IP Config Command**
 ipconfig 
-**Ping Command**
+## **Ping Command**
 ping "IPV4 Address" ex: ping "192.168.0.1"
-**Tracert Command**
+## **Tracert Command**
 tracert "website" ex: tracert "www.google.com"
-**NS Lookup Command**
+## **NS Lookup Command**
 ns lookup then ">" appears then type "www.google.com"
