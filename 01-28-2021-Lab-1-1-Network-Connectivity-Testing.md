@@ -7,5 +7,7 @@ The ipconfig command is a fast way of determining your computer's IP address and
 The ping command is used to test connectivity to an internet destination.
 ## **Tracert Command**
 ### tracert "website" ex: tracert "www.google.com"
+Traceroute is used to track in real-time a pathway taken by a packet on an IP network from source to destination it also reports the IP addresses of all the routers it pinged in between. It also records the time taken for each hop that the packet makes during its route to the destination.
 ## **NS Lookup Command**
 ### ns lookup then ">" appears then type "www.google.com"
+This command line tool is used to obtain domain name or IP address mapping or for any other specific DNS record.
