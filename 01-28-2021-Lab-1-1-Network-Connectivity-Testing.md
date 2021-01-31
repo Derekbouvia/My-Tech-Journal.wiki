@@ -11,3 +11,5 @@ Traceroute is used to track in real-time a pathway taken by a packet on an IP ne
 ## **NS Lookup Command**
 ### ns lookup then ">" appears then type "www.google.com"
 This command line tool is used to obtain domain name or IP address mapping or for any other specific DNS record.
+# To open a command prompt on windows
+Type cmd in Search bar at bottom of screen
