@@ -2,3 +2,5 @@
 * [[02/07/2021 Lab 2-1 Intro to Packet Tracer and Deploying/Pinging Devices]]
 * [[02/07/2021 Lab 2-2 Observing LAN Activity]]
 * [[02/08/2021 Lab 3-1 ARP Observation]]
+* [[02/17/2021 Lab 3-2 Observing ARP in Packet Tracer]]
+* [[02/17/2021 Lab 4-1 Simple Routing Lab]]
