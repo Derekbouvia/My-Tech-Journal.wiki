@@ -1,3 +1,3 @@
-* **How do you assign IP addresses and subnet masks to PCs in Packet Tracer?**
-* **How do you enter admin mode on the CLI in Packet Tracer?**
-* **How can you view the MAC address table from the CLI in Packet Tracer?**
+* **How do you assign IP addresses and subnet masks to PCs in Packet Tracer?** To assign IP addresses to a computer, select the computer then click the config tab, then FastEthernet0 then type the IP address in the box Do the same for the Subnet mask in the subnet mask box
+* **How do you enter admin mode on the CLI in Packet Tracer?** Select CLI (Command line interface), if the prompt looks like switch> then you need to type enable to enter admin mode.
+* **How can you view the MAC address table from the CLI in Packet Tracer?** To view the MAC address table from the CLI in Packet Tracer while in the Command line interface type   show mac address-table
