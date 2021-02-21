@@ -1,3 +1,5 @@
+# **Brief Summary of Lab**
+In this lab we configured and observed a simple routed network. We watched the layer 2 header changes as a packet crossed a router and recognized the role of the default gateway.
 * **How do you set the gateway address on a workstation in Packet Tracer?** To set the gateway address on a workstation in packet tracer you choose the Config tab, and then choose 'Settings' in the left-hand menu. You can enter the gateway IP in the 'Gateway' field (make sure the 'Static' button above it is selected).
 * **How do you set the IP and subnet mask on different interfaces of a multilayer switch?** Click on the multilayer switch, choose the Config tab in the window that appears, and then pick the FastEthernet interface that you want to configure 
 * **How do you set which types of packets you want to see in Simulation Mode?** After clicking simulation on the right side of the window click on the simulation panel click the 'Show All/None' button at the bottom of this window, and then click the 'Edit Filters' button there will be options for ICMP and other protocols.
