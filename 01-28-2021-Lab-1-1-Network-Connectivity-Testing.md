@@ -1,4 +1,5 @@
 # **Brief Summary of Lab**
+In this lab we tested simple network connectivity using common command-line tools like ping, tracert, and nslookup.  We also looked at concepts of IP addresses and hostnames.
 # **Commands**
 ## **IP Config Command**
 ### ipconfig 
