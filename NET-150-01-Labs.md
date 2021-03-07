@@ -4,3 +4,7 @@
 * [[02/08/2021 Lab 3-1 ARP Observation]]
 * [[02/17/2021 Lab 3-2 Observing ARP in Packet Tracer]]
 * [[02/17/2021 Lab 4-1 Simple Routing Lab]]
+* [[02/28/2021 Lab 5-1 IP/Subnet Mask Exercises]]
+* [[03/02/2021 Lab 5-2 Subnetting Charts]]
+* [[03/07/2021 Lab 6-1 Simple Subnet Design]]
+* [[03-07-2021 Lab 6-2 Subnetting in Packet Tracer]]
