@@ -1,0 +1,3 @@
+# **Brief Summary of Lab**
+In this lab we completed the chart on subnets using our vlsm table for reference
+* **What steps would you take to subnet a network?** To subnet a network first you need to convert to binary. Next you need to calculate the subnet address by performing a bitwise AND operation (1+1=1, 1+0 or 0+1=0, 0=0+0) on the host ip address and subnet mask. The result is the subnet address in which the host is situated. Next you need to find the host range so the remaining bits are used for defining hosts within a particular subnet.The subnet address is identified by all 0 bits in the host part of the address then calculate the total number of subnets and hosts per subnets
