@@ -1,5 +1,6 @@
 # **Brief Summary of Lab**
 In this lab we observed and reflected the implications of internetworking when connecting multiple routers.
+
 **How do you enter "config mode" from the command-line interface of a router?**
 
  Click on a router and then Go into CLI type “enable” then enter then “config terminal”
