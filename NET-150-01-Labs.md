@@ -8,3 +8,6 @@
 * [[03/02/2021 Lab 5-2 Subnetting Charts]]
 * [[03/07/2021 Lab 6-1 Simple Subnet Design]]
 * [[03-07-2021 Lab 6-2 Subnetting in Packet Tracer]]
+* [[03-14-2021 Lab 7-1 Tracing Routes]]
+* [[03-28-2021 Lab 9-1 Packet Tracer: Static Routing]]
+* [[03-28-2021 Lab 9-2 Packet Tracer Static Routing Part II]]
