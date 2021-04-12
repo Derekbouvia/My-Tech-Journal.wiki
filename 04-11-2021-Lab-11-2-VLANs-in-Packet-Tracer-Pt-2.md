@@ -1,5 +1,6 @@
 # **Brief Summary of Lab**
 In this lab we Configured inter-VLAN routing on a multi-layer switch.
+
 **What is required for devices on different VLANs to ping each other?**
 
 follow the steps to connect the router.  
