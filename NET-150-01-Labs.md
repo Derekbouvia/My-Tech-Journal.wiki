@@ -11,3 +11,7 @@
 * [[03-14-2021 Lab 7-1 Tracing Routes]]
 * [[03-28-2021 Lab 9-1 Packet Tracer: Static Routing]]
 * [[03-28-2021 Lab 9-2 Packet Tracer Static Routing Part II]]
+* [[04-04-2021 Lab 10-1 Packet Tracer RIP Lab]]
+* [[04-04-2021 Lab 10-2 Packet Tracer RIP Routing Packet Tracer 2]]
+* [[04-11-2021 Lab 11-1 VLANs in Packet Tracer Pt 1]]
+* [[04-11-2021 Lab 11-2 VLANs in Packet Tracer Pt 2]]
