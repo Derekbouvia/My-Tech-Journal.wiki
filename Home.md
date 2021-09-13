@@ -1,6 +1,6 @@
 # Dereks Tech Journal
 ## SYS-255-02
-* [[SYS-255-02 Labs/Tech Journal]]
+* [[Lab 2/Tech Journal]]
 
 ## SYS-140-04
 * [[SYS-140-04 Labs]]
