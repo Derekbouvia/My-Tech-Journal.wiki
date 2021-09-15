@@ -2,6 +2,7 @@
 Linux Commands and their purpose
 # pwd     
 shows present working directory
+#
 /home    navigates to home directory
 -ls      Lists the contents of the directory
 man hier  shows the manual page indicating what each directory in the file hierarchy is used for.
