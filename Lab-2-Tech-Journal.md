@@ -1,18 +1,27 @@
 # **Brief Summary of Lab**
-URL for vSphere once on Champlain Network:  https://vcenter01.cyber.local
-URL for Remote Access https://viewportal.champlain.edu
-My network assignment 10.0.17.105
--Logged into vcenter and edited settings on vm
--Changed network adapters on fw-01 1 = WAN AND 2=LAN
-Passwords
-pfSense	admin	pfsense
-IPV4 Properties
-Right click network icon -> Scroll to bottom, change adapter options -> Ethernet o right click properties, Double click IPV4
-WKS01 - SYS-255-02
-IP 10.0.5.100
-Subnet 255.255.255.0
-Default Gateway 10.0.5.2
-Preferred DNS Server 10.0.5.2
+Located and opened virtual machine ad01 and made sure to adjust the network adapters to SYS255-02-LAN-derek.bouvia
+
+Serever manager (desktop app) can be searched from start menu
+to change IPv4 properties click network icon bottom right in task bar
+IP address: 10.0.5.5
+Netmask: 255.255.255.0
+Gateway: 10.0.5.2
+DNS: 10.0.5.2
+
+Active Directory Domain Services -> Add features ->Active directory Domain services
+
+Make sure hostname is set then promote server to domain controller
+Deployment configuration -> add new forest
+
+DNS -> Manager ->click on name ex: derek.local then New Host (A or AAAA name) add reference then create PTR record
+dont forget to add reverse lookup zone Reverse Lookup Zones -> New Zone -. Enter Network ID -> Update PTR record
+*may need to refresh for updated reverse dns entries*
+
+Create a Named Domain User
+AD DS -> Users and Computers  ->Users -> New-> Users ...enter info -> Add to a group
+object names ->Domain Admins
+
+
 # **Commands**
 ## **IP Config Command**
 ### ipconfig 
@@ -20,6 +29,3 @@ The ipconfig command is a fast way of determining your computer's IP address and
 ## **Ping Command**
 ### ping "IPV4 Address" ex: ping "192.168.0.1"
 The ping command is used to test connectivity to an internet destination.
-## **Tracert Command**
-### tracert "website" ex: tracert "www.google.com"
-Traceroute is used to track in real-time a pathway taken by a packet on an IP network from source to destination it also reports the IP addresses of all the routers it pinged in between. It also records the time taken for each hop that the packet makes during its route to the destination.
