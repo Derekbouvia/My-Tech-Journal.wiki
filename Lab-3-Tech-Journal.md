@@ -1,5 +1,7 @@
 # **Brief Summary of Lab**
 
+##To set a static IP address on CentOS Linux 
+
 Use the nmtui gui to add the ip address of the system and change the ip config from automatic to manual
 
 Linux Commands and their purpose
