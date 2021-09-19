@@ -1,4 +1,7 @@
 # **Brief Summary of Lab**
+
+Use the nmtui gui to add the ip address of the system and change the ip config from automatic to manual
+
 Linux Commands and their purpose
 # pwd     
 shows present working directory
