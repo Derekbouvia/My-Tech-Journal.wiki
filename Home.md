@@ -3,6 +3,7 @@
 * [[Lab 1/Tech Journal]]
 * [[Lab 2/Tech Journal]]
 * [[Lab 3/Tech Journal]]
+* [[Lab 4/Tech Journal]]
 
 ## SYS-140-04
 * [[SYS-140-04 Labs]]
