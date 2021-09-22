@@ -1,5 +1,8 @@
 #SSH
 
+
+To secure SSH from remote access on Centos
+
 In Powershell-
 
 type ===> ssh derek@dhcp01-derek
@@ -15,6 +18,8 @@ vim   /etc
 / = search for something in menu
 
 i = enter edit mode
+
+cmd --> id    gives user id
 
 esc = get out of edit mode
 
