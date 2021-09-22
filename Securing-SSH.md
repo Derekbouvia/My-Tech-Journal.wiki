@@ -11,11 +11,19 @@ then login from prompt
 
 *any time need to elevate priveleges for root use   ==> sudosu     that will put user in root
 
+once in root use command  --> vim /etc/ssh/sshd_config
+
+search for line "PermitRootLogin and change from yes to no
+
+Make sure to save changes by restarting using cmd 
+
+systemctl restart sshd
+
 vim is the text editor
 
-vim   /etc
+vim   /etc/ssh/sshd_config
 
-/ = search for something in menu
+/ = when in menu to search for something in file
 
 i = enter edit mode
 
