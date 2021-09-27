@@ -11,3 +11,8 @@ systemctl restart dhcpd.service
 --> Configure firewall (Dont forget the permanent flag(--) so changes dont get lost!
 
 3 Items related to DHCP and related wireshark packets
+
+release and renew
+
+small lease times
+
