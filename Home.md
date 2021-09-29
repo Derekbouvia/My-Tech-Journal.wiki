@@ -4,6 +4,7 @@
 * [[Lab 2/Tech Journal]]
 * [[Lab 3/Tech Journal]]
 * [[Lab 4/Tech Journal]]
+* [[Linux File Permissions]]
 * [[Securing SSH]]
 
 ## SYS-140-04
