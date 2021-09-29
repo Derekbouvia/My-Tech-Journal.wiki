@@ -10,7 +10,7 @@ DNS: 10.0.5.2
 
 Active Directory Domain Services -> Add features ->Active directory Domain services
 
-Make sure hostname is set then promote server to domain controller
+# **Make sure hostname is set then promote server to domain controller**
 Deployment configuration -> add new forest
 
 DNS -> Manager ->click on name ex: derek.local then New Host (A or AAAA name) add reference then create PTR record
