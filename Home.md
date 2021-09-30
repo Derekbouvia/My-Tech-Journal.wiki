@@ -6,6 +6,7 @@
 * [[Lab 4/Tech Journal]]
 * [[Linux File Permissions]]
 * [[Securing SSH]]
+* [[Lab 5/Tech Journal]]
 
 ## SYS-140-04
 * [[SYS-140-04 Labs]]
