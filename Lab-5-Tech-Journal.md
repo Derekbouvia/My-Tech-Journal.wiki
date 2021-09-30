@@ -20,7 +20,7 @@ Group Policy result scope computer command   => gpresult /scope computer /r
 
 To prepare for next weeks assessment ive created a compiled document in google drive of past labs instructions followed by
 
- my github tech journal 
+ my github tech journal notes that pertain to each lab and im going to try to redo the labs and make note of
 
-notes that pertain to each lab and im going to try to redo the labs and make note of the parts that im still having issues with.
+ the parts that im still having issues with.
 
