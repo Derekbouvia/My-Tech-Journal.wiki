@@ -33,7 +33,7 @@ CLick Commit>Close
 
 ***Use same specs as previous DHCP lab*** 
 
-
+right click ipv4 to edit 
 
 
 
