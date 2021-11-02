@@ -29,6 +29,11 @@ Choose “Skip AD authorization” if the DHCP server is standalone and not join
 CLick Commit>Close
 
 
+***make sure DHCP Tools are installed on ad02 so dhcp can be configured.** 
+
+***Use same specs as previous DHCP lab*** 
+
+
 
 
 
