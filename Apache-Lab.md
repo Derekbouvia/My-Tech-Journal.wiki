@@ -17,13 +17,12 @@ usermod -a -G wheel derek        <-- Added to group wheel as sudo
 
 Make sure to turn ssh off with  /etc/ssh/sshd_config
 
+change #Permitlogin from yes to no and remove #(comment out sign)
 
 once done make sure to restart -> (run sudo if necessary)    systemctl restart sshd
 
-change #Permitlogin from yes to no and remove #(comment out sign)
-
 to configure  
 
--> windows server core is sconfig
+-> windows server core command is sconfig
 
--> Linux  is nmtui
+-> Linux command is nmtui
