@@ -1,11 +1,18 @@
--Hard wire
+# -Hard wire
 
--set up centos
+# -to configure  
+
+
+-> windows server core command is `sconfig`
+
+-> Linux command is `nmtui`
+
+# -set up centos
 
 *Remember hostname web01-derek
 
 Add user
-root@localhost   etc#useradd_derek
+root@localhost   `etc#useradd_derek`
 
 passwd derek
 
@@ -17,12 +24,11 @@ usermod -a -G wheel derek        <-- Added to group wheel as sudo
 
 Make sure to turn ssh off with  /etc/ssh/sshd_config
 
-change #Permitlogin from yes to no and remove #(comment out sign)
+type `nano /etc/ssh/sshd_config`  that will get me into the file to edit
 
-once done make sure to restart -> (run sudo if necessary)    systemctl restart sshd
+change #PermitRootlogin from yes to no and remove #(comment out sign)
 
-to configure  
+control x to exit out of editing
 
--> windows server core command is sconfig
+once done make sure to restart -> (run sudo if necessary)    `systemctl restart sshd`
 
--> Linux command is nmtui
