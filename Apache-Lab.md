@@ -41,3 +41,11 @@ go into AD > Server Manager > DNS > Derek.local > add host enter host name and I
 `# firewall-cmd --zone=public --permanent --add-service=http --add-service=https`    adding ports for http and https
 
 # ** DO NOT FORGET TO RUN** `systemctl restart httpd`
+
+# to write a file in sudo 
+
+command is  --> `sudo nano "file".php`
+
+nano file starts with  >     <?php
+
+nano file ends with    >      ?>
