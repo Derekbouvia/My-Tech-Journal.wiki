@@ -32,3 +32,10 @@ control x to exit out of editing
 
 once done make sure to restart -> (run sudo if necessary)    `systemctl restart sshd`
 
+# Make sure to update DNS
+
+Get IP address of web01
+
+go into AD > Server Manager > DNS > Derek.local > add host enter host name and IP
+
+`# firewall-cmd --zone=public --permanent --add-service=http --add-service=https`    adding ports for http and https
