@@ -11,6 +11,7 @@
 * [[Apache Lab]]
 * [[Apache Logging]]
 * [[Bash Scripting]]
+* [[Linux Assessment Prep]]
 ## SYS-140-04
 * [[SYS-140-04 Labs]]
 * [[SYS-140-04 Course Journals]]
