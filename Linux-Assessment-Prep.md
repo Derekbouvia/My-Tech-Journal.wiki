@@ -91,14 +91,23 @@ exit
 Wordpress
 
 Make sure logged in to /home/derek
+
 cd ~ 
+
 wget http://wordpress.org/latest.tar.gz
+
 tar xzvf latest.tar.gz
+
 sudo rsync -avP ~/wordpress/ /var/www/html/
+
 mkdir /var/www/html/wp-content/uploads
+
 sudo chown -R apache:apache /var/www/html/*
+
 cd /var/www/html
+
 cp wp-config-sample.php wp-config.php
+
 nano wp-config.php
 
 // ** MySQL settings - You can get this info from your web host ** //
