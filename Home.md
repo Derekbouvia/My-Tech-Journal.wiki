@@ -1,4 +1,6 @@
 # Dereks Tech Journal
+## SYS-265-01
+* [[Lab00 - Routing and Windows]]
 ## SYS-255-02
 * [[Lab 1/Tech Journal]]
 * [[Lab 2/Tech Journal]]
