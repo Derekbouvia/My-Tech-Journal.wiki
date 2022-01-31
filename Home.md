@@ -1,6 +1,8 @@
 # Dereks Tech Journal
 ## SYS-265-01
 * [[Lab00 - Routing and Windows]]
+* [[Lab01 - DHCP]]
+* [[Lab02 - Lab Network Management]]
 ## SYS-255-02
 * [[Lab 1/Tech Journal]]
 * [[Lab 2/Tech Journal]]
