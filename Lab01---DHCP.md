@@ -1,10 +1,10 @@
 # To install DHCP follow Steps
 
-## 1.) Open Server Manager
+##1.) Open Server Manager
 
-## 2.) Add Roles and Features -> Next -> Select Role Based 
-## 3.) Click Server to install DHCP on -> Click Next -> Select DHCP in Server Roles -> Add Features
-## 4.) On Features screen click next
+##2.) Add Roles and Features -> Next -> Select Role Based 
+##3.) Click Server to install DHCP on -> Click Next -> Select DHCP in Server Roles -> Add Features
+##4.) On Features screen click next
 ## 5.) On DHCP Server click next
 ## 6.) Confirmation page -> Select Automatically Restart Service if required -> Click Install
 
