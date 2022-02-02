@@ -41,6 +41,8 @@ systemctl restart dhcpd.service
 
 --> Configure firewall (Dont forget the permanent flag(--) so changes dont get lost!
 
+ # firewall-cmd --permanent --zone=public --add-port="specified port"
+
 3 Items related to DHCP and related wireshark packets
 
 release and renew
