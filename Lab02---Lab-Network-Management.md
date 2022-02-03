@@ -9,8 +9,10 @@
 # Install SNMP Client 
 ## sudo yum install net-snmp-utils
 
-## to allow SNMP through web01's firewall using port 161 use command.. firewall-cmd --zone=public --add-port=161/udp --permanent
-## Make sure to reload using command... firewall-cmd --reload
+## to allow SNMP through web01's firewall using port 161 use command.. 
+# firewall-cmd --zone=public --add-port=161/udp --permanent
+## Make sure to reload using command... 
+# firewall-cmd --reload
 
 # To Install snmp feature to AD01
 ### 1.)Go to Server Manager
