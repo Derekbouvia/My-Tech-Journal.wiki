@@ -1,4 +1,4 @@
-# Enable SNMP Services on pfSense
+## Enable SNMP Services on pfSense
 # Log in to web interface for pfSense - SNMP settings can be accessed by going to the top right menu > Services > SNMP
 1.) make sure enable box is checked for SNMP Daemon and its controls
 2.) Polling Port
