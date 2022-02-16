@@ -4,6 +4,7 @@
 
 Edit networking config in ''/etc/netplan/00-snapd-config.yaml''
 <code>
+
 network:
   ethernets:
     your_adapter_here:
