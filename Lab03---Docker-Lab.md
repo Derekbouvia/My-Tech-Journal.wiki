@@ -24,9 +24,7 @@ network:
 
 then run ''sudo netplan apply''
 
-An example config file:
 
-{{:sys265:netconf.png?400|}}
 
 ===== Install Docker on Centos 7=====
   - <code>sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
