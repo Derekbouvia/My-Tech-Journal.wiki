@@ -1,6 +1,6 @@
 ****** Docker Lab ******
 
-====== Ubuntu Networking Setup ======
+****** Ubuntu Networking Setup ******
 
 Edit networking config in ''/etc/netplan/00-snapd-config.yaml''
 
