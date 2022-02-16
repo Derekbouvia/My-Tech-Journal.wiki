@@ -32,7 +32,9 @@ then run ''sudo netplan apply''
 </code>
   - <code>sudo yum install docker-ce -y</code>
   - <code>sudo systemctl start docker && sudo systemctl enable docker</code>
+
 ===== Install Docker Compose =====
+
   - <code>sudo yum install epel-release</code>
   - <code>sudo yum install python-pip</code>
   - <code>sudo pip install docker-compose</code>
