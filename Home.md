@@ -3,6 +3,7 @@
 * [[Lab00 - Routing and Windows]]
 * [[Lab01 - DHCP]]
 * [[Lab02 - Lab Network Management]]
+* [[Lab03 - Docker Lab]]
 ## SYS-255-02
 * [[Lab 1/Tech Journal]]
 * [[Lab 2/Tech Journal]]
