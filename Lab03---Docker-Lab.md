@@ -1,7 +1,8 @@
 ====== Docker Lab ======
+
 ====== Ubuntu Networking Setup ======
+
 Edit networking config in ''/etc/netplan/00-snapd-config.yaml''
-<code>
 network:
   ethernets:
     your_adapter_here:
@@ -10,7 +11,7 @@ network:
       nameservers:
         addresses: [your_dns_ip]
         search: [your_domain_here]
-  version: 2</code>
+  version: 2
 
 then run ''sudo netplan apply''
 
