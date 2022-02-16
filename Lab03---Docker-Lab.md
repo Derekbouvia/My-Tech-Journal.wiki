@@ -26,7 +26,7 @@ then run ''sudo netplan apply''
 
 
 
-===== Install Docker on Centos 7=====
+****** Install Docker on Centos 7 ******
   - <code>sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 
 </code>
@@ -35,14 +35,14 @@ then run ''sudo netplan apply''
 
 
 
-===== Install Docker Compose =====
+****** Install Docker Compose ******
 
   - <code>sudo yum install epel-release</code>
   - <code>sudo yum install python-pip</code>
   - <code>sudo pip install docker-compose</code>
 
 
-===== Useful docker commands=====
+****** Useful docker commands ******
 
   - List all running containers:<code>docker container ls</code>
   - Stop all containers:<code>docker kill $(docker ps -q)</code>
