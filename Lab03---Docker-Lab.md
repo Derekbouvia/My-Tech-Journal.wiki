@@ -19,8 +19,9 @@ An example config file:
 {{:sys265:netconf.png?400|}}
 
 ===== Install Docker on Centos 7=====
-  - <code>wget https://download.docker.com/linux/centos/docker-ce.repo\
- -O /etc/yum.repos.d/docker.repo</code>
+  - <code>sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+</code>
   - <code>sudo yum install docker-ce -y</code>
   - <code>sudo systemctl start docker && sudo systemctl enable docker</code>
 ===== Install Docker Compose =====
