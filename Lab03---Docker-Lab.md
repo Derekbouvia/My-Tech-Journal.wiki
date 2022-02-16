@@ -3,7 +3,9 @@
 ====== Ubuntu Networking Setup ======
 
 Edit networking config in ''/etc/netplan/00-snapd-config.yaml''
+
 network:
+
   ethernets:
     your_adapter_here:
       addresses: [your_ip_here]
