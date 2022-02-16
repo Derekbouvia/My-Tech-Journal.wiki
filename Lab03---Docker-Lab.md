@@ -19,7 +19,6 @@ network:
         addresses: [your_dns_ip]
 
         search: [your_domain_here]
-
   version: 2
 
 
