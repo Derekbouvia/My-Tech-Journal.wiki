@@ -115,3 +115,13 @@ my prometheus.yml file looked like this
            prometheus_listen_port: 9090
          roles:
            - lrk.prometheus
+
+## Prepare Windows mgmt01-derek for Ansible
+- Ensure OpenSSH is running and if not install using powershell prompt
+- commands to execute
+- Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+- Start-Service sshd
+- Set-Service -Name sshd -StartupType 'Automatic'
+
+# Set Powershell to be Default Shell for SSH
+-
