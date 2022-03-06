@@ -143,3 +143,17 @@ my inventory.txt file looked like this
      [windows:vars]
      ansible_shell_type=powershell
 
+## Software deployement using win_chocolatey
+- Created windows_software.yml file in the roles directory
+- mine looked like
+---
+     - name: install windows applications
+       hosts: windows
+       tasks:
+         - name: Install Firefox and 7zip
+           win_chocolatey:
+             name:
+             - firefox
+             - 7zip
+             state: present
+     
