@@ -1,9 +1,9 @@
 # PART 1 : Git
-## to install git - "sudo apt-get install git" on ubuntu or "sudo yum install git" on centos
+##to install git - "sudo apt-get install git" on ubuntu or "sudo yum install git" on centos
 
 ## To pull a repository execute "git clone http://github.com/Derekbouvia/My-Tech-Journal"
 
-## Created a directory structure mine was ~My-Tech-Journal/SYS265/docker01
+##Created a directory structure mine was ~My-Tech-Journal/SYS265/docker01
 
 ## To create a file from text into a README, command is "echo "docker01 cnfiguration">> README.md
 
