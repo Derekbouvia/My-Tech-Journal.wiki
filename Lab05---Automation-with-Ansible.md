@@ -77,7 +77,7 @@ or
 
 mine looked like this
 ---
-  -     -name: webmin SYS265
+  -    - name: webmin SYS265
          hosts: webmin
          become: true
          vars:
