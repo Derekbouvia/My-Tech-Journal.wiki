@@ -71,7 +71,7 @@ or
 
 - where "semuadmin" and "ltr" is the author of the script and "webmin" and prometheus" is the role of the script
 
-## Create and execute playbook
+## Create playbook
 
 - in the roles directory, create file called webmin.yml
 
@@ -87,4 +87,31 @@ mine looked like this
          - semuadmin.webmin
 
 
- 
+ ## Execute playbook
+- run command "ansible-playbook -i inventory.txt roles/webmin.yml
+- access the webmin webpage by browsing to the url "ansible2-derek.derek.local:10000"
+
+## Assign different role to ansible2 - i used prometheus
+
+my prometheus.yml file looked like this
+
+---
+18 lines (18 sloc)  555 Bytes
+---
+  - hosts: prometheus
+    become: true
+    vars:
+      install_utilities: true
+      firewalld_enable: true
+      prometheus_group: prometheus
+      prometheus_user: prometheus
+      prometheus_path_install: /opt/prometheus
+      prometheus_path_log: /var/log/prometheus
+      prometheus_path_pid: /var/run/prometheus
+      prometheus_path_data: /var/lib/prometheus
+      prometheus_components: [prometheus]
+      prometheus_version: 1.7.1
+      prometheus_service_name: prometheus
+      prometheus_listen_port: 9090
+    roles:
+      - lrk.prometheus
