@@ -89,9 +89,9 @@ mine looked like this
 
            firewalld_enable: true
 
-    roles:
+         roles:
 
-    - semuadmin.webmin
+         - semuadmin.webmin
 
 
  
