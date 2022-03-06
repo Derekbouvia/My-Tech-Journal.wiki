@@ -85,9 +85,9 @@ mine looked like this
 
     vars:
 
-      install_utilities: true
+           install_utilities: true
 
-      firewalld_enable: true
+           firewalld_enable: true
 
     roles:
 
