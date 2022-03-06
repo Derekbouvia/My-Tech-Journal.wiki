@@ -77,20 +77,13 @@ or
 
 mine looked like this
 ---
-  -      -name: webmin SYS265
-
+  -     -name: webmin SYS265
          hosts: webmin
-
          become: true
-
          vars:
-
            install_utilities: true
-
            firewalld_enable: true
-
          roles:
-
          - semuadmin.webmin
 
 
