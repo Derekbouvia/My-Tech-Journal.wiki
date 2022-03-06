@@ -58,3 +58,21 @@ ansible1-derek
 [webmin]
 
 ansible2-derek
+
+- to test execute command "ansible webmin -m ping -i inventory.txt"
+
+## Downloadin scripts with Ansible Galaxy
+
+- execute "ansible-galaxy install semuadmin.webmin -p roles/"
+
+or
+
+- "ansible-galaxy install ltr.prometheus -p roles/
+
+- where "semuadmin" and "ltr" is the author of the script and "webmin" and prometheus" is the role of the script
+
+## Create and execute playbook
+
+- in the roles directory, create file called webmin.yml
+
+- my webmin file 
