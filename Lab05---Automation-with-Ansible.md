@@ -33,3 +33,24 @@
 - eval $(ssh-agent)
 - ssh-add -t <amount_of_seconds>
 
+## Prepare Ansible
+
+- In home directory of deployer on controller: mkdir -p ansible/roles
+- cd ansible
+- vi inventory.txt
+- add "ansible1-derek" and "ansible2-derek" on the first and second line
+
+## Test First run 
+
+- run command "ansible all -m ping -i inventory.txt
+- run command "ansible all -a hostname -i inventory.txt
+- run command "andible all -a df -i inventory.txt
+
+## Add roles to Ansible
+
+- go to inventory.txt and enter role in brackets above each entry
+ex.
+[prometheus]
+ansible1-derek
+[webmin]
+ansible2-derek
