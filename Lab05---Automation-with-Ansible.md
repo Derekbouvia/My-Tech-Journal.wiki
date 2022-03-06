@@ -52,9 +52,7 @@
 ex.
 
 [prometheus]
-
 ansible1-derek
 
 [webmin]
-
 ansible2-derek
