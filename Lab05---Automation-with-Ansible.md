@@ -123,5 +123,23 @@ my prometheus.yml file looked like this
 - Start-Service sshd
 - Set-Service -Name sshd -StartupType 'Automatic'
 
-# Set Powershell to be Default Shell for SSH
--
+## Set Powershell to be Default Shell for SSH
+- commands to execue as admin in powershell
+- Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+- New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+
+## SSH into mgmt01
+- execute "ssh derek.bouvia-adm@derek.local@mgmt01-derek
+- create a new role called windows for the windows machine being automated in the inventory.txt file
+
+my inventory.txt file looked like this
+---
+     [prometheus]
+     ansible1-derek
+     [webmin]
+     ansible2-derek
+     [windows]
+     mgmt01-derek
+     [windows:vars]
+     ansible_shell_type=powershell
+
