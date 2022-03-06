@@ -75,16 +75,23 @@ or
 
 - in the roles directory, create file called webmin.yml
 
-==== Webmin ====
-<code>---
+mine looked like this
+---
   - name: webmin SYS265
+
     hosts: webmin
+
     become: true
+
     vars:
+
       install_utilities: true
+
       firewalld_enable: true
+
     roles:
-    - semuadmin.webmin</code>
+
+    - semuadmin.webmin
 
 
  
