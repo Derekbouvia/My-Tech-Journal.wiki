@@ -16,4 +16,20 @@
 
 ## Create sudo users on ansible1-derek and ansible2-derek
 
--
+- Created this file "/etc/sudoers.d/sys265"
+- in file add text "deployer ALL=(ALL) NOPASSWD:ALL" This lets deployer user elevate to root without password
+
+## Create RSA keypair on controller-derek
+
+- ssh-keygen -t rsa -C "sys265"
+
+## Add public key to ansible1-derek and ansible2-derek
+
+- ssh-copy-id -i ./id_rsa.pub deployer@ansible1-derek
+- ssh-copy-id -i ./id_rsa.pub deployer@ansible2-derek
+
+## Decrypt private key allowing for passwordless ssh
+
+- eval $(ssh-agent)
+- ssh-add -t <amount_of_seconds>
+
