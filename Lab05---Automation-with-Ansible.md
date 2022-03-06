@@ -156,4 +156,9 @@ my inventory.txt file looked like this
              - firefox
              - 7zip
              state: present
+
+## Execute the playbook 
+- execute command " ansible-playbook -i inventory.txt roles/windows_software.yml --ask-pass
+
+## Challenges i faced was making sure i had made to sure to  make sure the roles were installed from ansible galaxy to make sure they ran correctly and i also had to uninstall the chocolatey directory in C:\ProgramData\chocolately and then reinstalled and it worked after that.
      
