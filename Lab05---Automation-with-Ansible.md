@@ -2,6 +2,6 @@
 
 ## The 3 vms we used were
 
-### controller-derek 10.0.5.90
-### ansible1-derek 10.0.5.91
-### ansible2-derek 10.0.5.92
+### controller-derek - 10.0.5.90
+### ansible1-derek - 10.0.5.91
+### ansible2-derek - 10.0.5.92
