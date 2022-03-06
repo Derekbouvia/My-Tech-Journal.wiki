@@ -50,7 +50,11 @@
 
 - go to inventory.txt and enter role in brackets above each entry
 ex.
+
 [prometheus]
+
 ansible1-derek
+
 [webmin]
+
 ansible2-derek
