@@ -6,6 +6,7 @@
 * [[Lab03 - Docker Lab]]
 * [[Lab04 - Git + Linux SSH Script]]
 * [[Lab05 - Automation with Ansible]]
+* [[AD - GPO]]
 ## SYS-255-02
 * [[Lab 1/Tech Journal]]
 * [[Lab 2/Tech Journal]]
