@@ -1,4 +1,6 @@
 # Dereks Tech Journal
+## SEC-350 Network & Security Controls
+* [[Lab 1.1 Routing and DMZ]]
 ## SYS-265-01
 * [[Lab00 - Routing and Windows]]
 * [[Lab01 - DHCP]]
