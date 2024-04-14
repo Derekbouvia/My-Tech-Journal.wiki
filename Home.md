@@ -2,7 +2,6 @@
 
 ## SEC-350 Network & Security Controls
 * [[Lab 1.1 Routing and DMZ]]
-## NET-330 Network Design
 ## SYS-265-01
 * [[Lab00 - Routing and Windows]]
 * [[Lab01 - DHCP]]
