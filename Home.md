@@ -30,10 +30,5 @@
 
 ***
 
-## NET-150-01
-* [[NET-150-01 Labs]]
-* [[NET-150-01 Course Journals]]
-***
-
 Topics
 
