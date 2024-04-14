@@ -1,1 +1,0 @@
-* [[NET150-01 Week 1 Journal]]
