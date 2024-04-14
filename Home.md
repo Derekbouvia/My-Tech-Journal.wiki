@@ -1,5 +1,5 @@
 # Dereks Tech Journal
-## SEC-335 Ethical Hacking & Penetration Testing
+
 ## SEC-350 Network & Security Controls
 * [[Lab 1.1 Routing and DMZ]]
 ## NET-330 Network Design
